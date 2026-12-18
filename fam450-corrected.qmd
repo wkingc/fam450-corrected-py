@@ -65,7 +65,7 @@ In practice, auditors are rarely interested in the above hypotheses and instead 
 library("reticulate")
 library("kableExtra")
 
-fam450 <- import("fam450")
+fam450 <- import("fam450", convert = FALSE)
 df_py <- fam450$fam450gt()
 df_py <- df_py$reset_index()
 df_dict <- df_py$to_dict(orient = "list")
